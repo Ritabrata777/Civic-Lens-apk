@@ -1,0 +1,10 @@
+/target/
+/out/
+*.jks
+*.keystore
+*.apk
+!/apk/CivicLens.apk
+*.p12
+*.pem
+.env*
+local.properties
